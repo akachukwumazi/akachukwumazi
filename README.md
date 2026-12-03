@@ -8,7 +8,7 @@ Frontend developer in Nigeria building fast, accessible web interfaces with Next
 - I hand clients full ownership of their domain, hosting and assets, plus an admin area so they update their own content
 
 ## Projects
-**Logsnest**: a hotel management platform built with Next.js. Guests browse hotels and book rooms; each hotel's admin manages only its own data behind role-based access.
+**LuxNest**: a hotel management platform built with Next.js. Guests browse hotels and book rooms; each hotel's admin manages only its own data behind role-based access.
 
 **Crypto dashboard**: a React app built on the CoinGecko API, with live price charts and dark mode.
 
